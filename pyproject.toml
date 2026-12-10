@@ -1,0 +1,5 @@
+[project]
+name = "1-how-to-write-a-lisp-interpreter-in-python"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = []
